@@ -1,0 +1,1 @@
+export default function RainfallChart(){const v=[24,31,28,44,52,68,61,73,58,81]; return <div className="chart"><div className="chart-bars">{v.map((x,i)=><div key={i} className="bar-wrap"><i style={{height:`${x}%`}}/><small>{i+1}h</small></div>)}</div></div>}

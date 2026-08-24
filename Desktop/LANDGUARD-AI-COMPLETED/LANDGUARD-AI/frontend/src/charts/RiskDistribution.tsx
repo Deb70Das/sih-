@@ -1,0 +1,1 @@
+export default function RiskDistribution(){return <div className="donut-wrap"><div className="donut"><b>128</b><small>Zones</small></div><div className="donut-list"><span>Critical <b>12</b></span><span>High <b>31</b></span><span>Moderate <b>45</b></span><span>Low <b>40</b></span></div></div>}
