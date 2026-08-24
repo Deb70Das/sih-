@@ -1,0 +1,1 @@
+export default function Navbar({page}:{page:string}){return <header className="navbar"><div><span className="crumb">LandGuard AI</span><span className="slash">/</span><b>{page}</b></div><div className="top-actions"><span className="live"><i/> LIVE</span><span>🔔</span><div className="avatar">D</div></div></header>}

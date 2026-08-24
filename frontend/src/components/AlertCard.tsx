@@ -1,0 +1,1 @@
+import {Alert} from '../types/risk'; export default function AlertCard({a}:{a:Alert}){return <div className="alert-row"><span className={`severity ${a.severity.toLowerCase()}`}>{a.severity}</span><div><b>{a.title}</b><small>{a.location} · {a.time}</small></div><span className="alert-arrow">›</span></div>}

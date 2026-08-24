@@ -1,0 +1,3 @@
+import {MapPoint} from '../types/map';
+const pts:MapPoint[]=[{id:1,name:'Darjeeling',lat:27.04,lng:88.26,risk:88,type:'village'},{id:2,name:'Kalimpong',lat:27.06,lng:88.47,risk:72,type:'landslide'},{id:3,name:'Kurseong',lat:26.88,lng:88.28,risk:55,type:'road'},{id:4,name:'Mirik',lat:26.89,lng:88.18,risk:31,type:'village'}];
+export default function RiskMap(){return <div className="fake-map"><div className="map-grid"/>{pts.map((p,i)=><div key={p.id} className="map-pin" style={{left:`${20+i*20}%`,top:`${28+(i%2)*25}%`}}><span className={p.risk>=80?'critical':p.risk>=60?'high':p.risk>=30?'moderate':'low'}>{p.risk}</span><small>{p.name}</small></div>)}<div className="map-label">Darjeeling Hills · West Bengal</div></div>}

@@ -1,0 +1,1 @@
+export default function RiskTrend(){return <div className="trend"><svg viewBox="0 0 500 160" preserveAspectRatio="none"><polyline fill="none" stroke="currentColor" strokeWidth="4" points="0,125 55,115 110,118 165,95 220,105 275,72 330,82 385,48 440,55 500,20"/></svg></div>}

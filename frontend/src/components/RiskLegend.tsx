@@ -1,0 +1,1 @@
+export default function RiskLegend(){return <div className="legend"><b>RISK LEVEL</b><span><i className="critical"/>Critical 80–100</span><span><i className="high"/>High 60–79</span><span><i className="moderate"/>Moderate 30–59</span><span><i className="low"/>Low 0–29</span></div>}
