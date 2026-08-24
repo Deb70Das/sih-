@@ -1,0 +1,2 @@
+import {useState} from 'react'; import {predictRisk} from '../services/api'; import {RiskPrediction} from '../types/risk';
+export function useRisk(){const [prediction,setPrediction]=useState<RiskPrediction|null>(null); const [loading,setLoading]=useState(false); const run=async(payload:any)=>{setLoading(true); try{const r=await predictRisk(payload);setPrediction(r);return r}finally{setLoading(false)}}; return {prediction,loading,run};}

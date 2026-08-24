@@ -1,0 +1,1 @@
+export default function MapControls({layer,setLayer}:{layer:string;setLayer:(x:string)=>void}){return <div className="map-controls">{['Risk','Rainfall','Terrain','Satellite'].map(x=><button className={layer===x?'selected':''} onClick={()=>setLayer(x)} key={x}>{x}</button>)}</div>}

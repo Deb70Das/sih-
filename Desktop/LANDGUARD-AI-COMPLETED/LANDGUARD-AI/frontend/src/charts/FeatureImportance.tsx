@@ -1,0 +1,1 @@
+export default function FeatureImportance(){return <div className="features">{[['Rainfall intensity',86],['Soil moisture',74],['Slope angle',61],['Historical events',48],['Satellite change',37]].map(([n,v])=><div key={String(n)}><span>{n}</span><i><b style={{width:`${v}%`}}/></i><strong>{v}%</strong></div>)}</div>}
